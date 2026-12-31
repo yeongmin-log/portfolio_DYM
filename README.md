@@ -7,5 +7,6 @@
 | `index.html` | 화면 구성과 문구 |
 | `scenes.js` | 로봇이 움직이는 3D 장면 |
 | `covers/` | 프로젝트 표지 이미지 |
+| `steps/` | 프로젝트 수행 방식 그림 |
 | `news/` | 기사 사진 (저작권은 각 언론사에 있습니다) |
 | `lib/` | three.js(MIT), Pretendard 글꼴(OFL)과 라이선스 |
